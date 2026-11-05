@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "primary-fixed": "#c7ebd4", "surface-container-lowest": "#ffffff", "outline": "#727973", "outline-variant": "#c1c8c2", "surface-container-highest": "#e6e2da", "inverse-surface": "#31302b", "on-tertiary": "#ffffff", "surface-tint": "#456553", "on-tertiary-fixed": "#00210b", "on-primary": "#ffffff", "primary": "#032517", "tertiary": "#00260e", "on-surface": "#1c1c17", "on-tertiary-container": "#5fae72", "surface-variant": "#e6e2da", "surface-container-high": "#ece8e0", "on-secondary-fixed": "#2a1800", "surface": "#fdf9f1", "on-surface-variant": "#424843", "secondary-container": "#ffb957", "error": "#ba1a1a", "surface-container-low": "#f7f3eb", "on-primary-fixed-variant": "#2d4d3c", "on-primary-container": "#83a590", "secondary-fixed-dim": "#ffb957", "primary-fixed-dim": "#abcfb8", "inverse-on-surface": "#f4f0e8", "tertiary-fixed-dim": "#88d899", "on-error-container": "#93000a", "on-tertiary-fixed-variant": "#005226", "surface-bright": "#fdf9f1", "on-secondary": "#ffffff", "tertiary-container": "#003e1b", "on-error": "#ffffff", "on-secondary-fixed-variant": "#643f00", "on-background": "#1c1c17", "secondary-fixed": "#ffddb5", "error-container": "#ffdad6", "secondary": "#835400", "tertiary-fixed": "a3f5b3", "background": "#fdf9f1", "surface-dim": "#dddad2", "on-secondary-container": "#734a00", "surface-container": "#f1ede6", "inverse-primary": "#abcfb8", "primary-container": "#1b3b2b", "on-primary-fixed": "#002113" }, borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, spacing: { "margin": "3rem", "gutter": "1.5rem", "space-2xl": "4rem", "space-xs": "0.25rem", "margin-mobile": "1.25rem", "space-md": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "gutter-mobile": "1rem", "space-xl": "2.5rem" }, fontFamily: { "caption": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Noto Serif"], "body-lg": ["Plus Jakarta Sans"], "headline-md": ["Noto Serif"], "body-xl": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-lg": ["Noto Serif"], "display-lg-mobile": ["Noto Serif"], "label-md": ["Plus Jakarta Sans"], "headline-xl": ["Noto Serif"], "label-sm": ["Plus Jakarta Sans"], "display-lg": ["Noto Serif"], "headline-sm": ["Noto Serif"] }, fontSize: { "caption": ["10px", { "lineHeight": "14px", "letterSpacing": "0.05em", "fontWeight": "500" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-xl-mobile": ["28px", { "lineHeight": "36px", "fontWeight": "600" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "500" }], "body-xl": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "500" }], "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "700" }], "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-28 flex flex-col justify-between px-margin-mobile pt-space-xs pb-space-xs"><div class="flex items-center justify-between gap-space-sm"><div class="flex flex-col min-w-0 flex-1"><span class="font-headline-sm text-headline-sm text-primary-container truncate leading-none">Uday Nutrition Coach</span><span class="font-caption text-caption text-secondary tracking-wider uppercase mt-0.5 truncate">Vedic Agro-Nutrition &amp; Vitality</span></div><div class="flex items-center gap-space-sm shrink-0"><a class="w-11 h-11 rounded-full bg-surface-container flex items-center justify-center text-primary-container hover:bg-secondary-fixed transition-colors active:scale-95" href="tel:9381459980"><span class="material-symbols-outlined text-[20px]">call</span></a><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_1px_8px_rgba(0,0,0,0.04)]" src="https://lh3.googleusercontent.com/aida/AEtjO1XztmQKezZNtGGXCcMO9luHM6gM4PRFnQrdGPR3eA1QvMeYW_7NFdbXLmHgBMetD4n7vPu0jFDHlwzdYVU4QDvEjgiGTCKnZj1gzLdnfQoCx9NxkokIdxltJ132vi8WyX5nWnc6Y9pdKKyNZuF8FSB6ZQqBa25jW6Sa5mLqzixuP_ft7uvfIPUePdZY0pabzHzfjDh8bnlaQ3zRAIXseKZdiHu-uPAMMg8W4YBApNCK0mj-2Q5SLXUNVaCw"/></div></div><div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5"><a class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" data-path="home" href="#home">Home</a><a class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" data-path="catalog" href="#catalog">Catalog</a><a class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" data-path="how-to-prepare" href="#prepare">How to Prepare</a><a class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" data-path="opportunity" href="#opportunity">Opportunity</a><a class="shrink-0 px-space-sm py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm hover:text-primary transition-colors" data-path="contact-and-order" href="#contact">Contact &amp; Order</a></div></div></header><main class="flex flex-col relative w-full pt-28 pb-space-2xl bg-surface"><div class="flex flex-col w-full text-on-surface scroll-smooth">
+<!-- STICKY QUICK NAV PILL BAR -->
+<div class="sticky top-28 z-30 w-full px-margin-mobile py-space-xs bg-surface/95 backdrop-blur-md shadow-sm">
+<div class="flex items-center gap-space-xs overflow-x-auto no-scrollbar py-0.5">
+<a class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container-high text-primary-container font-label-sm text-label-sm active:scale-95 transition-transform hover:bg-secondary-fixed" href="#home">
+<span>🏠</span><span>Home</span>
+</a>
+<a class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-transform hover:bg-secondary-fixed" href="#catalog">
+<span>🌾</span><span>32 Ingredients</span>
+</a>
+<a class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-transform hover:bg-secondary-fixed" href="#prepare">
+<span>🥣</span><span>How to Prepare</span>
+</a>
+<a class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-transform hover:bg-secondary-fixed" href="#opportunity">
+<span>💼</span><span>Opportunity</span>
+</a>
+<a class="shrink-0 flex items-center gap-1 px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm active:scale-95 transition-transform hover:bg-secondary-fixed" href="#contact">
+<span>📞</span><span>Contact &amp; Order</span>
+</a>
+</div>
+</div>
+<!-- SECTION 1: #home (Home & Brand Hero) -->
+<section class="flex flex-col px-margin-mobile pt-space-md pb-space-xl gap-space-lg scroll-mt-44" id="home">
+<!-- Announcement Badge -->
+<div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-primary-fixed text-primary-container text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">verified</span>
+<span>FSSAI Lic. 10124026000511 • 32 Raw Ayurvedic Grains &amp; 6 Dry Fruits</span>
+</div>
+<!-- Editorial Hero Card -->
+<div class="flex flex-col gap-space-sm bg-surface-container-lowest p-space-lg rounded-xl shadow-sm">
+<span class="text-caption font-caption tracking-widest text-secondary uppercase">సిరిధాన్యాల అమృత కలశం</span>
+<h1 class="text-headline-xl-mobile font-headline-xl-mobile text-primary tracking-tight leading-tight">
+        Nourish Your Life Naturally
+      </h1>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+        Discover the sacred vitality of 32 pure grains, seeds, and therapeutic dry fruits. Authentic stone-pounded Siridhanya nutrition designed for metabolic renewal and all-day stamina.
+      </p>
+<div class="flex items-center gap-2 text-label-sm font-label-sm text-secondary mt-1">
+<span class="material-symbols-outlined text-[18px]">eco</span>
+<span>100% Traditional Stone Pounded • Zero Added Sugar</span>
+</div>
+</div>
+<!-- Wholesome Family Pack Quick Card -->
+<div class="flex flex-col bg-surface-container p-space-md rounded-xl shadow-sm gap-space-sm">
+<div class="flex items-start justify-between gap-2">
+<div class="flex flex-col">
+<span class="text-label-sm font-label-sm text-secondary uppercase tracking-wider">Wholesome Family Pack</span>
+<span class="text-headline-sm font-headline-sm text-primary">₹1,596 <span class="text-body-sm font-body-sm text-on-surface-variant font-normal">/ 2 KG Pack (4 x 500g)</span></span>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed text-caption font-caption">
+          DTDC &amp; RTC Cargo
+        </span>
+</div>
+<div class="flex flex-col gap-2 pt-2">
+<a class="flex items-center justify-center gap-2 w-full py-3 rounded-lg bg-primary-container text-surface font-label-lg text-label-lg shadow-sm active:scale-95 transition-transform" href="https://wa.me/919959708593?text=Hi%20Coach%20Uday,%20I%20would%20like%20to%20order%20the%202KG%20Millet%20Malt%20Pack" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Enquire &amp; Order on WhatsApp</span>
+</a>
+<a class="flex items-center justify-center gap-1.5 w-full py-2.5 rounded-lg bg-surface-container-high text-primary-container font-label-sm text-label-sm hover:bg-secondary-fixed transition-colors" href="#catalog">
+<span>Explore All 32 Grains</span>
+<span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+</a>
+</div>
+</div>
+<!-- Meet Coach Uday Kiran Card -->
+<div class="flex flex-col bg-primary-container text-surface p-space-lg rounded-xl shadow-md gap-space-md">
+<div class="flex items-center gap-space-md">
+<img alt="Coach Uday Kiran" class="w-20 h-28 object-cover rounded-lg shadow-sm shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfHww76KTJa_4B-0AnUO1tKjUBnwYmumuhntDNWPYcO3qcdjDA_gmrj_dpBtSttFzPF85i_VfLu6BkR8VIn-iKiU-TssZ4MvL80Of6V4eRooZEwuPpprpGMv9TlIBcAYKBR0z3rpQuFK8bUlOmAvN-PJyYWadlvvxdu9bg7JfDRKbBgjBHp3F6bdfAgrTXeuV9bi2oIr-kIRJh63TxYEqRvCIoPtTojsc4qWfzx5tmKwot_1iC_7gcvg"/>
+<div class="flex flex-col min-w-0">
+<span class="text-caption font-caption text-secondary-fixed uppercase tracking-wider">Certified Nutritionist</span>
+<h2 class="text-headline-sm font-headline-sm leading-snug">Uday Kiran</h2>
+<span class="text-body-sm font-body-sm text-primary-fixed-dim leading-snug mt-0.5">Founder &amp; Siridhanya Wellness Specialist</span>
+<div class="flex items-center gap-1 text-caption font-caption text-secondary-container mt-1">
+<span class="material-symbols-outlined text-[14px]">history_edu</span>
+<span>Empowering families since 2010</span>
+</div>
+</div>
+</div>
+<blockquote class="bg-surface/10 p-space-sm rounded-lg text-body-sm font-body-sm italic text-surface leading-relaxed">
+        “Our food must be our medicine. By reviving Siridhanya millets enriched with therapeutic dry fruits and zero additives, we help your body reclaim natural metabolic rhythm.”
+      </blockquote>
+<!-- Badges -->
+<div class="grid grid-cols-2 gap-2">
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface/10">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">assignment</span>
+<span class="text-caption font-caption">Daily Diet Charts</span>
+</div>
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface/10">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">restaurant</span>
+<span class="text-caption font-caption">Meal Replacement</span>
+</div>
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface/10">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">health_and_safety</span>
+<span class="text-caption font-caption">Digestive Support</span>
+</div>
+<div class="flex items-center gap-1.5 p-2 rounded-lg bg-surface/10">
+<span class="material-symbols-outlined text-[16px] text-secondary-fixed">monitor_heart</span>
+<span class="text-caption font-caption">Sugar &amp; BP Wellness</span>
+</div>
+</div>
+<a class="flex items-center justify-center gap-2 py-3 rounded-lg bg-secondary text-surface font-label-md text-label-md shadow-sm active:scale-95 transition-transform" href="https://wa.me/919959708593?text=Hi%20Coach%20Uday,%20I%20would%20like%20to%20book%20a%20free%201-on-1%20Nutrition%20Consult" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px]">calendar_month</span>
+<span>Book Free 1-on-1 WhatsApp Consult</span>
+</a>
+</div>
+<!-- Standard of Purity Badges (6 grid) -->
+<div class="flex flex-col gap-space-xs">
+<span class="text-label-sm font-label-sm text-secondary uppercase tracking-wider">The Purity Guarantee</span>
+<div class="grid grid-cols-3 gap-2">
+<div class="flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container text-center gap-1">
+<span class="material-symbols-outlined text-primary text-[22px]">nature</span>
+<span class="text-caption font-caption font-semibold text-primary">100% Natural</span>
+</div>
+<div class="flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container text-center gap-1">
+<span class="material-symbols-outlined text-primary text-[22px]">grain</span>
+<span class="text-caption font-caption font-semibold text-primary">Gluten Free</span>
+</div>
+<div class="flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container text-center gap-1">
+<span class="material-symbols-outlined text-primary text-[22px]">no_meals</span>
+<span class="text-caption font-caption font-semibold text-primary">Rice &amp; Wheat Free</span>
+</div>
+<div class="flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container text-center gap-1">
+<span class="material-symbols-outlined text-primary text-[22px]">do_not_disturb_on</span>
+<span class="text-caption font-caption font-semibold text-primary">Soya Free</span>
+</div>
+<div class="flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container text-center gap-1">
+<span class="material-symbols-outlined text-primary text-[22px]">block</span>
+<span class="text-caption font-caption font-semibold text-primary">Zero Sugar</span>
+</div>
+<div class="flex flex-col items-center justify-center p-2.5 rounded-lg bg-surface-container text-center gap-1">
+<span class="material-symbols-outlined text-primary text-[22px]">science</span>
+<span class="text-caption font-caption font-semibold text-primary">No Chemicals</span>
+</div>
+</div>
+</div>
+<!-- Dr. Khadar Valli Inspiration Card -->
+<div class="flex items-center gap-3 p-space-md rounded-xl bg-surface-container-high text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[32px] shrink-0">workspace_premium</span>
+<div class="flex flex-col">
+<span class="text-label-md font-label-md text-primary font-semibold">డాక్టర్ ఖాదర్ వలీ ఆశీస్సులతో...</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Crafted following authentic Siridhanya grain ratios for maximum micro-nutrient absorption and digestive harmony.</span>
+</div>
+</div>
+</section>
+<!-- SECTION 2: #catalog (32 Ingredients & Product Catalog) -->
+<section class="flex flex-col px-margin-mobile pt-space-lg pb-space-xl gap-space-md bg-surface-container-low scroll-mt-44" id="catalog">
+<div class="flex flex-col gap-1">
+<span class="text-caption font-caption tracking-widest text-secondary uppercase">Complete Formula Matrix</span>
+<h2 class="text-headline-xl-mobile font-headline-xl-mobile text-primary">
+        32 Ingredients Superior Millet Malt
+      </h2>
+<p class="text-body-md font-body-md text-secondary font-medium">
+        “మన ఆహారమే మనకు ఔషధం కావాలి — చికిత్స కన్నా నివారణే మేలు”
+      </p>
+</div>
+<!-- Search & Filter Controls -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 px-3 py-2 bg-surface-container-lowest rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">search</span>
+<input class="w-full bg-transparent text-body-md font-body-md text-on-surface focus:outline-none" id="ingredient-search" placeholder="Search by English or Telugu name..." type="text"/>
+</div>
+<!-- Category Filter Pills -->
+<div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1" id="filter-pills">
+<button class="cat-pill shrink-0 px-3 py-1 rounded-full bg-primary-container text-surface text-label-sm font-label-sm" data-cat="all">
+          All (32)
+        </button>
+<button class="cat-pill shrink-0 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm" data-cat="siridhanya">
+          సిరిధాన్యాలు (5)
+        </button>
+<button class="cat-pill shrink-0 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm" data-cat="chirudhanya">
+          చిరు ధాన్యాలు (3)
+        </button>
+<button class="cat-pill shrink-0 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm" data-cat="trunadhanya">
+          తృణధాన్యాలు (4)
+        </button>
+<button class="cat-pill shrink-0 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm" data-cat="pulses">
+          పప్పుధాన్యాలు (5)
+        </button>
+<button class="cat-pill shrink-0 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm" data-cat="dryfruits">
+          డ్రై ఫ్రూట్స్ (6)
+        </button>
+<button class="cat-pill shrink-0 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant text-label-sm font-label-sm" data-cat="seedsherbs">
+          గింజధాన్యాలు &amp; హెర్బ్స్ (9)
+        </button>
+</div>
+</div>
+<!-- 32 Ingredients Grid -->
+<div class="grid grid-cols-2 gap-2.5" id="ingredient-grid">
+<!-- 1 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="siridhanya" data-keywords="korralu కొర్రలు foxtail millet">
+<span class="text-caption font-caption text-secondary">#01 • సిరిధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">కొర్రలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Foxtail Millet</span>
+</div>
+<!-- 2 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="siridhanya" data-keywords="saamalu సామలు little millet">
+<span class="text-caption font-caption text-secondary">#02 • సిరిధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">సామలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Little Millet</span>
+</div>
+<!-- 3 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="siridhanya" data-keywords="arikalu అరికలు kodo millet">
+<span class="text-caption font-caption text-secondary">#03 • సిరిధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">అరికలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Kodo Millet</span>
+</div>
+<!-- 4 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="siridhanya" data-keywords="oodalu ఊదలు barnyard millet">
+<span class="text-caption font-caption text-secondary">#04 • సిరిధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">ఊదలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Barnyard Millet</span>
+</div>
+<!-- 5 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="siridhanya" data-keywords="andukorralu అందుకొర్రలు browntop millet">
+<span class="text-caption font-caption text-secondary">#05 • సిరిధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">అందుకొర్రలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Browntop Millet</span>
+</div>
+<!-- 6 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="chirudhanya" data-keywords="ragulu రాగులు finger millet ragi">
+<span class="text-caption font-caption text-secondary">#06 • చిరు ధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">రాగులు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Finger Millet (Ragi)</span>
+</div>
+<!-- 7 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="chirudhanya" data-keywords="sajjalu సజ్జలు pearl millet bajra">
+<span class="text-caption font-caption text-secondary">#07 • చిరు ధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">సజ్జలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pearl Millet (Bajra)</span>
+</div>
+<!-- 8 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="chirudhanya" data-keywords="jonnalu జొన్నలు sorghum jowar">
+<span class="text-caption font-caption text-secondary">#08 • చిరు ధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">జొన్నలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Sorghum (Jowar)</span>
+</div>
+<!-- 9 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="pulses" data-keywords="pesalu పెసలు green gram moong">
+<span class="text-caption font-caption text-secondary">#09 • పప్పుధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">పెసలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Green Gram</span>
+</div>
+<!-- 10 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="pulses" data-keywords="ulavalu ఉలవలు horse gram">
+<span class="text-caption font-caption text-secondary">#10 • పప్పుధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">ఉలవలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Horse Gram</span>
+</div>
+<!-- 11 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="pulses" data-keywords="alasandalu అలసందలు black-eyed peas lobia">
+<span class="text-caption font-caption text-secondary">#11 • పప్పుధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">అలసందలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Black-Eyed Peas</span>
+</div>
+<!-- 12 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="trunadhanya" data-keywords="mokka jonnalu మొక్కజొన్న corn maize">
+<span class="text-caption font-caption text-secondary">#12 • తృణధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">మొక్కజొన్న</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Corn (Maize)</span>
+</div>
+<!-- 13 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="pulses" data-keywords="kandulu కందులు toor dal pigeon pea">
+<span class="text-caption font-caption text-secondary">#13 • పప్పుధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">కందులు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Toor Dal</span>
+</div>
+<!-- 14 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="pulses" data-keywords="bataneelu బఠాణీలు green peas">
+<span class="text-caption font-caption text-secondary">#14 • పప్పుధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">బఠాణీలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Green Peas</span>
+</div>
+<!-- 15 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="trunadhanya" data-keywords="minumulu మినుములు urad dal black gram">
+<span class="text-caption font-caption text-secondary">#15 • తృణధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">మినుములు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Urad Dal</span>
+</div>
+<!-- 16 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="trunadhanya" data-keywords="shenagalu శెనగలు kala chana bengal gram">
+<span class="text-caption font-caption text-secondary">#16 • తృణధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">శెనగలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Kala Chana</span>
+</div>
+<!-- 17 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="trunadhanya" data-keywords="veru shenaga వేరుశెనగ groundnuts peanuts">
+<span class="text-caption font-caption text-secondary">#17 • తృణధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">వేరుశెనగ</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Groundnuts</span>
+</div>
+<!-- 18 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="dryfruits" data-keywords="badam బాదం almonds">
+<span class="text-caption font-caption text-secondary">#18 • డ్రై ఫ్రూట్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">బాదం</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Almonds</span>
+</div>
+<!-- 19 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="dryfruits" data-keywords="pista పిస్తా pistachios">
+<span class="text-caption font-caption text-secondary">#19 • డ్రై ఫ్రూట్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">పిస్తా</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pistachios</span>
+</div>
+<!-- 20 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="dryfruits" data-keywords="jeedipappu జీడిపప్పు cashews">
+<span class="text-caption font-caption text-secondary">#20 • డ్రై ఫ్రూట్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">జీడిపప్పు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Cashews</span>
+</div>
+<!-- 21 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="dryfruits" data-keywords="walnuts వాల్ నట్స్ walnuts">
+<span class="text-caption font-caption text-secondary">#21 • డ్రై ఫ్రూట్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">వాల్ నట్స్</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Walnuts</span>
+</div>
+<!-- 22 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="dryfruits" data-keywords="endu kharjooram ఎండు ఖర్జూరం dates">
+<span class="text-caption font-caption text-secondary">#22 • డ్రై ఫ్రూట్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">ఎండు ఖర్జూరం</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Dried Dates</span>
+</div>
+<!-- 23 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="dryfruits" data-keywords="endu draksha ఎండు ద్రాక్ష raisins kismis">
+<span class="text-caption font-caption text-secondary">#23 • డ్రై ఫ్రూట్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">ఎండు ద్రాక్ష</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Raisins</span>
+</div>
+<!-- 24 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="gummadi ginjalu గుమ్మడి గింజలు pumpkin seeds">
+<span class="text-caption font-caption text-secondary">#24 • గింజధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">గుమ్మడి గింజలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Pumpkin Seeds</span>
+</div>
+<!-- 25 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="avishe ginjalu అవిశె గింజలు flax seeds">
+<span class="text-caption font-caption text-secondary">#25 • గింజధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">అవిశె గింజలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Flax Seeds</span>
+</div>
+<!-- 26 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="puccha ginjalu పుచ్చ గింజలు watermelon seeds">
+<span class="text-caption font-caption text-secondary">#26 • గింజధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">పుచ్చ గింజలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Watermelon Seeds</span>
+</div>
+<!-- 27 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="poddu thirugudu పొద్దుతిరుగుడు sunflower seeds">
+<span class="text-caption font-caption text-secondary">#27 • గింజధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">పొద్దుతిరుగుడు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Sunflower Seeds</span>
+</div>
+<!-- 28 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="menthulu మెంతులు fenugreek seeds">
+<span class="text-caption font-caption text-secondary">#28 • హెర్బ్స్ &amp; గింజలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">మెంతులు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Fenugreek</span>
+</div>
+<!-- 29 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="saggubiyyam సగ్గుబియ్యం sago sabudana">
+<span class="text-caption font-caption text-secondary">#29 • తృణధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">సగ్గుబియ్యం</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Sago</span>
+</div>
+<!-- 30 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="shonti శొంటి dry ginger">
+<span class="text-caption font-caption text-secondary">#30 • హెర్బ్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">శొంటి</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Dry Ginger</span>
+</div>
+<!-- 31 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="yaalukalu యాలకులు cardamom">
+<span class="text-caption font-caption text-secondary">#31 • హెర్బ్స్</span>
+<span class="text-headline-sm font-headline-sm text-primary">యాలకులు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Cardamom</span>
+</div>
+<!-- 32 -->
+<div class="ingredient-card flex flex-col p-3 rounded-lg bg-surface-container-lowest shadow-sm" data-category="seedsherbs" data-keywords="varigalu వరిగలు proso millet">
+<span class="text-caption font-caption text-secondary">#32 • చిరు ధాన్యాలు</span>
+<span class="text-headline-sm font-headline-sm text-primary">వరిగలు</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant">Proso Millet</span>
+</div>
+</div>
+<!-- Health Benefits Box -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container gap-space-sm mt-2">
+<span class="text-label-lg font-label-lg text-primary font-semibold">ముఖ్యమైన ఆరోగ్య ప్రయోజనాలు (Key Health Benefits):</span>
+<div class="flex flex-col gap-2">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container mt-0.5">check_circle</span>
+<span class="text-body-md font-body-md text-on-surface">బరువు తగ్గడానికి &amp; బెల్లీ ఫ్యాట్ నియంత్రణ (Weight Loss &amp; Visceral Fat Reduction)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container mt-0.5">check_circle</span>
+<span class="text-body-md font-body-md text-on-surface">షుగరు వ్యాధిని కంట్రోల్ చేయడానికి (Type-2 Blood Glucose Stabilization)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container mt-0.5">check_circle</span>
+<span class="text-body-md font-body-md text-on-surface">బిపి కంట్రోల్ &amp; గ్యాస్ ట్రబుల్ నివారణ (BP Regulation &amp; Acid Reflux Relief)</span>
+</div>
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] text-tertiary-container mt-0.5">check_circle</span>
+<span class="text-body-md font-body-md text-on-surface">ఆర్థరైటిస్ (కీళ్ల నొప్పులు) &amp; మహిళల PCOD సమస్యలు దూరం చేసేందుకు (Joint Pain &amp; Hormonal Balance)</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: #prepare (How to Prepare Step-by-Step Guide) -->
+<section class="flex flex-col px-margin-mobile pt-space-lg pb-space-xl gap-space-md scroll-mt-44" id="prepare">
+<div class="flex flex-col gap-1">
+<span class="text-caption font-caption tracking-widest text-secondary uppercase">విధానం &amp; వినియోగం</span>
+<h2 class="text-headline-xl-mobile font-headline-xl-mobile text-primary">
+        Visual Brewing Guide
+      </h2>
+<p class="text-body-md font-body-md text-on-surface-variant">
+        Simple, traditional ritual to maximize bioactive bioavailability and ease digestive warmth.
+      </p>
+</div>
+<!-- Morning vs Night Switch Buttons -->
+<div class="flex p-1 bg-surface-container rounded-lg">
+<button class="flex-1 py-2 rounded-lg bg-surface-container-lowest text-primary font-label-sm text-label-sm shadow-sm transition-all" id="btn-routine-morning">
+        ☀️ Morning Routine (ఉదయం)
+      </button>
+<button class="flex-1 py-2 rounded-lg text-on-surface-variant font-label-sm text-label-sm transition-all" id="btn-routine-night">
+        🌙 Night Routine (రాత్రి)
+      </button>
+</div>
+<!-- Routine Card Display -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-lowest shadow-sm gap-space-sm" id="routine-card">
+<div class="flex items-center justify-between">
+<span class="text-headline-sm font-headline-sm text-primary" id="routine-title">Morning Vitality Fuel</span>
+<span class="px-2.5 py-1 rounded-full bg-primary-fixed text-primary-container text-caption font-caption font-semibold" id="routine-dosage">2 Spoons + 250ml Water</span>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant" id="routine-desc">
+        Mix 2 tablespoons of malt in 250ml water without lumps. Simmer on low flame for 15 minutes. Consume warm along with light breakfast or as a mid-morning energy anchor.
+      </p>
+<div class="grid grid-cols-3 gap-2 pt-2 text-center">
+<div class="p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-[20px] text-primary">soup_kitchen</span>
+<span class="text-caption font-caption block mt-1">1. Mix Cold</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-[20px] text-secondary">local_fire_department</span>
+<span class="text-caption font-caption block mt-1">2. Low Flame</span>
+</div>
+<div class="p-2 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-[20px] text-tertiary-container">timer</span>
+<span class="text-caption font-caption block mt-1">3. 15 Min Simmer</span>
+</div>
+</div>
+</div>
+<!-- Crucial Directive Box -->
+<div class="flex items-start gap-3 p-space-md rounded-xl bg-secondary-container/20 text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[28px] shrink-0 mt-0.5">priority_high</span>
+<div class="flex flex-col">
+<span class="text-label-md font-label-md text-secondary font-bold">CRUCIAL DIRECTIVE: 15 MINUTES BOILING</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant mt-0.5">
+          Simmering for a complete 15 minutes breaks down raw phytates, enables smooth enzymatic digestion, avoids gas/bloating, and fully activates the bioavailability of all 32 ingredients.
+        </span>
+</div>
+</div>
+<!-- Interactive 15-Minute Simmer Timer -->
+<div class="flex flex-col items-center justify-center p-space-lg rounded-xl bg-primary-container text-surface gap-space-sm shadow-md">
+<span class="text-label-sm font-label-sm text-secondary-fixed uppercase tracking-wider">Simmer Timer Tool</span>
+<div class="text-display-lg-mobile font-headline-xl text-surface font-mono tracking-tight" id="timer-display">15:00</div>
+<span class="text-caption font-caption text-primary-fixed-dim uppercase tracking-wider" id="timer-status">Ready to begin</span>
+<div class="flex items-center gap-3 w-full max-w-xs mt-2">
+<button class="flex-1 py-2.5 rounded-lg bg-secondary text-surface font-label-md text-label-md active:scale-95 transition-transform shadow-sm" id="timer-toggle-btn">
+          Start 15m Timer
+        </button>
+<button class="px-4 py-2.5 rounded-lg bg-surface/20 text-surface font-label-md text-label-md active:scale-95 transition-transform" id="timer-reset-btn">
+          Reset
+        </button>
+</div>
+</div>
+<!-- Custom Taste Pairings -->
+<div class="flex flex-col gap-2">
+<span class="text-label-sm font-label-sm text-secondary uppercase tracking-wider">Recommended Pairings</span>
+<div class="grid grid-cols-2 gap-2">
+<div class="p-3 rounded-lg bg-surface-container flex flex-col gap-1">
+<span class="text-label-md font-label-md text-primary font-semibold">తాటి బెల్లం</span>
+<span class="text-caption font-caption text-on-surface-variant">Organic Palm Jaggery for authentic sweetness &amp; iron.</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex flex-col gap-1">
+<span class="text-label-md font-label-md text-primary font-semibold">సైంధవ లవణం</span>
+<span class="text-caption font-caption text-on-surface-variant">Saindhava Rock Salt for mineral-rich savory taste.</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex flex-col gap-1">
+<span class="text-label-md font-label-md text-primary font-semibold">పలచటి మజ్జిగ</span>
+<span class="text-caption font-caption text-on-surface-variant">Spiced Buttermilk with curry leaves &amp; hing after cooling.</span>
+</div>
+<div class="p-3 rounded-lg bg-surface-container flex flex-col gap-1">
+<span class="text-label-md font-label-md text-primary font-semibold">బాదం పాలు</span>
+<span class="text-caption font-caption text-on-surface-variant">Warm Almond Milk for a soothing bedtime tonic.</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: #opportunity (Business Partner Opportunity) -->
+<section class="flex flex-col px-margin-mobile pt-space-lg pb-space-xl gap-space-md bg-surface-container-low scroll-mt-44" id="opportunity">
+<div class="flex flex-col gap-1">
+<span class="text-caption font-caption tracking-widest text-secondary uppercase">Sony India Consumer Services Regd. No. 244 of 2010</span>
+<h2 class="text-headline-xl-mobile font-headline-xl-mobile text-primary">
+        Partner with Coach Uday
+      </h2>
+<p class="text-body-md font-body-md text-on-surface-variant">
+        Promote wholesome millet superfood wellness across Andhra Pradesh, Telangana, and Pan-India. Build long-term sustainable family income.
+      </p>
+</div>
+<!-- Highlights Bento -->
+<div class="grid grid-cols-1 gap-2.5">
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-caption font-caption text-secondary uppercase">Direct Referral</span>
+<span class="text-headline-sm font-headline-sm text-primary">₹200</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Per distributor join &amp; starter pack</span>
+</div>
+<span class="material-symbols-outlined text-[36px] text-tertiary-container">person_add</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-caption font-caption text-secondary uppercase">Matching Pair Bonus</span>
+<span class="text-headline-sm font-headline-sm text-primary">₹150</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">Initial 1:2 / 2:1, subsequently 1:1</span>
+</div>
+<span class="material-symbols-outlined text-[36px] text-secondary">handshake</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-caption font-caption text-secondary uppercase">Daily Ceiling Limit</span>
+<span class="text-headline-sm font-headline-sm text-primary">₹3,750 / Day</span>
+<span class="text-body-sm font-body-sm text-on-surface-variant">25 Pairs/Day • Power leg carry forward</span>
+</div>
+<span class="material-symbols-outlined text-[36px] text-primary">trending_up</span>
+</div>
+</div>
+<!-- Permanent Royalty Program -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-lowest shadow-sm gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="text-label-lg font-label-lg text-primary font-semibold">Permanent Royalty Club</span>
+<span class="px-2 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-caption font-caption">Monthly Recurring</span>
+</div>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+        Qualify with team milestones and unlock guaranteed gross monthly support + free nutrition product allocation:
+      </p>
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container">
+<span class="text-label-sm font-label-sm text-primary font-semibold">Gold Director</span>
+<span class="text-body-sm font-body-sm text-secondary font-bold">₹2,000/- Gross + 0.5 Kg Free</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container">
+<span class="text-label-sm font-label-sm text-primary font-semibold">Platinum Director</span>
+<span class="text-body-sm font-body-sm text-secondary font-bold">₹2,500/- Gross + 1.0 Kg Free</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container">
+<span class="text-label-sm font-label-sm text-primary font-semibold">Diamond Director</span>
+<span class="text-body-sm font-body-sm text-secondary font-bold">₹5,000/- Gross + 2.0 Kg Free</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container">
+<span class="text-label-sm font-label-sm text-primary font-semibold">Double Diamond</span>
+<span class="text-body-sm font-body-sm text-secondary font-bold">₹10,000/- Gross + 3.0 Kg Free</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container">
+<span class="text-label-sm font-label-sm text-primary font-semibold">Triple Diamond</span>
+<span class="text-body-sm font-body-sm text-secondary font-bold">₹20,000/- Gross + 4.0 Kg Free</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container">
+<span class="text-label-sm font-label-sm text-primary font-semibold">Crown to Triple Crown</span>
+<span class="text-body-sm font-body-sm text-secondary font-bold">₹40,000 - ₹90,000/-</span>
+</div>
+</div>
+</div>
+<!-- Statutory Compliance Notice -->
+<div class="flex items-start gap-2.5 p-3 rounded-lg bg-surface-container text-on-surface-variant">
+<span class="material-symbols-outlined text-[20px] text-outline shrink-0 mt-0.5">policy</span>
+<span class="text-caption font-caption leading-relaxed">
+        Statutory Compliance Notice: Sony India Consumer Services operates under direct selling ethics. Income plans are strictly linked to genuine product circulation and consumer consumption. No guaranteed investment returns.
+      </span>
+</div>
+<!-- WhatsApp Partner CTA -->
+<a class="flex items-center justify-center gap-2 w-full py-3 rounded-lg bg-tertiary-container text-surface font-label-lg text-label-lg shadow-sm active:scale-95 transition-transform" href="https://wa.me/919959708593?text=Hi%20Coach%20Uday,%20I%20am%20interested%20in%20becoming%20a%20Business%20Partner%20/%20Pin%20Stockist" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Apply / Ask Coach Uday on WhatsApp</span>
+</a>
+</section>
+<!-- SECTION 5: #contact (Contact & Order Enquiry) -->
+<section class="flex flex-col px-margin-mobile pt-space-lg pb-space-xl gap-space-lg scroll-mt-44" id="contact">
+<div class="flex flex-col gap-1">
+<span class="text-caption font-caption tracking-widest text-secondary uppercase">Order &amp; Connect</span>
+<h2 class="text-headline-xl-mobile font-headline-xl-mobile text-primary">
+        Get in Touch with Coach Uday
+      </h2>
+<p class="text-body-md font-body-md text-on-surface-variant">
+        Have questions on dosage, diet compatibility, or fast courier dispatch? Reach out directly.
+      </p>
+</div>
+<!-- Registered Hub & Founder Card -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-lowest shadow-sm gap-space-md">
+<div class="flex items-center gap-space-md">
+<img alt="Coach Uday Kiran" class="w-16 h-20 object-cover rounded-lg shadow-sm shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfHww76KTJa_4B-0AnUO1tKjUBnwYmumuhntDNWPYcO3qcdjDA_gmrj_dpBtSttFzPF85i_VfLu6BkR8VIn-iKiU-TssZ4MvL80Of6V4eRooZEwuPpprpGMv9TlIBcAYKBR0z3rpQuFK8bUlOmAvN-PJyYWadlvvxdu9bg7JfDRKbBgjBHp3F6bdfAgrTXeuV9bi2oIr-kIRJh63TxYEqRvCIoPtTojsc4qWfzx5tmKwot_1iC_7gcvg"/>
+<div class="flex flex-col">
+<span class="text-headline-sm font-headline-sm text-primary">Uday Kiran</span>
+<span class="text-body-sm font-body-sm text-secondary font-medium">Chief Nutrition Coach &amp; Founder</span>
+<span class="text-caption font-caption text-on-surface-variant mt-0.5">Sony India Consumer Services</span>
+</div>
+</div>
+<div class="flex flex-col gap-2 pt-1">
+<a class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container hover:bg-secondary-fixed transition-colors" href="https://wa.me/919959708593" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-tertiary-container">chat</span>
+<div class="flex flex-col">
+<span class="text-caption font-caption text-on-surface-variant">WhatsApp Consult Line</span>
+<span class="text-label-md font-label-md text-primary font-semibold">+91 99597 08593</span>
+</div>
+</a>
+<a class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container hover:bg-secondary-fixed transition-colors" href="tel:9381459980">
+<span class="material-symbols-outlined text-[20px] text-primary">call</span>
+<div class="flex flex-col">
+<span class="text-caption font-caption text-on-surface-variant">Voice Call Line</span>
+<span class="text-label-md font-label-md text-primary font-semibold">+91 93814 59980</span>
+</div>
+</a>
+<div class="flex items-start gap-3 p-2.5 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-[20px] text-secondary mt-0.5">location_on</span>
+<div class="flex flex-col">
+<span class="text-caption font-caption text-on-surface-variant">Registered Hub &amp; Experience Center</span>
+<span class="text-body-sm font-body-sm text-on-surface mt-0.5 leading-snug">
+              #85-5-37, 53 Chakravarthi’s Grand, J.N. Road, Near AKC College, Rajamahendravaram (Rajahmundry), AP - 533103
+            </span>
+</div>
+</div>
+<div class="flex items-center gap-3 p-2.5 rounded-lg bg-surface-container">
+<span class="material-symbols-outlined text-[20px] text-outline">mail</span>
+<div class="flex flex-col">
+<span class="text-caption font-caption text-on-surface-variant">Email Inquiries</span>
+<span class="text-body-sm font-body-sm text-on-surface">sonyindia.services@gmail.com</span>
+</div>
+</div>
+</div>
+<!-- Social Links -->
+<div class="flex items-center gap-2 pt-1">
+<a class="flex-1 flex items-center justify-center gap-1.5 py-2 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-secondary-fixed transition-colors" href="https://www.instagram.com/udaynutritioncoach?mdxt=MnQycWF3cjg3NzN6&amp;utm_source=qr" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span>
+<span>Instagram</span>
+</a>
+<a class="flex-1 flex items-center justify-center gap-1.5 py-2 rounded-lg bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-secondary-fixed transition-colors" href="https://youtube.com/@udaynutritioncoach" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px]">smart_display</span>
+<span>YouTube</span>
+</a>
+</div>
+</div>
+<!-- Logistics Delivery Pill Card -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container gap-2">
+<span class="text-label-md font-label-md text-primary font-semibold">Reliable Delivery Network</span>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">local_shipping</span>
+<span class="text-body-sm font-body-sm text-on-surface">DTDC Express Courier: 3-7 days (AP/TS), 10-12 days (Rest of India)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">directions_bus</span>
+<span class="text-body-sm font-body-sm text-on-surface">RTC Cargo Hub Pickup: 3-4 days across Andhra Pradesh &amp; Telangana</span>
+</div>
+</div>
+<!-- Direct Lead WhatsApp Capture Form -->
+<div class="flex flex-col p-space-md rounded-xl bg-surface-container-lowest shadow-sm gap-space-sm">
+<span class="text-headline-sm font-headline-sm text-primary">Instant WhatsApp Enquiry</span>
+<p class="text-body-sm font-body-sm text-on-surface-variant">Fill in your details below and your enquiry will open directly in Coach Uday’s WhatsApp:</p>
+<form class="flex flex-col gap-3 pt-1" id="order-enquiry-form">
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-primary font-semibold">Full Name *</label>
+<input class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface text-body-md font-body-md focus:outline-none" id="lead-name" placeholder="e.g. Ramesh Varma" required="" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-primary font-semibold">Calling Phone *</label>
+<input class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface text-body-md font-body-md focus:outline-none" id="lead-phone" placeholder="9381459980" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-primary font-semibold">WhatsApp Number *</label>
+<input class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface text-body-md font-body-md focus:outline-none" id="lead-whatsapp" placeholder="9959708593" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-primary font-semibold">City / District *</label>
+<input class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface text-body-md font-body-md focus:outline-none" id="lead-city" placeholder="e.g. Vijayawada" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-primary font-semibold">Pincode *</label>
+<input class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface text-body-md font-body-md focus:outline-none" id="lead-pincode" placeholder="e.g. 520001" required="" type="text"/>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-primary font-semibold">Primary Purpose *</label>
+<select class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface text-body-md font-body-md focus:outline-none" id="lead-purpose">
+<option value="Order 2KG Family Pack (₹1,596)">Order 2KG Family Pack (₹1,596)</option>
+<option value="Free Health &amp; Diet Consultation">Free Health &amp; Diet Consultation</option>
+<option value="Business Distributor Opportunity">Business Distributor Opportunity</option>
+<option value="Bulk / Stockist Inquiry">Bulk / Stockist Inquiry</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-label-sm font-label-sm text-primary font-semibold">Any Health Concerns / Notes</label>
+<textarea class="w-full px-3 py-2 rounded-lg bg-surface-container-low text-on-surface text-body-md font-body-md focus:outline-none" id="lead-notes" placeholder="e.g. Seeking weight loss plan, diabetic wellness..." rows="2"></textarea>
+</div>
+<button class="flex items-center justify-center gap-2 w-full py-3 rounded-lg bg-primary-container text-surface font-label-lg text-label-lg shadow-sm active:scale-95 transition-transform mt-1" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Send Enquiry via WhatsApp</span>
+</button>
+</form>
+</div>
+<!-- FAQ Accordion -->
+<div class="flex flex-col gap-2">
+<span class="text-label-lg font-label-lg text-primary font-semibold">Frequently Asked Questions</span>
+<div class="faq-item p-3 rounded-lg bg-surface-container cursor-pointer">
+<div class="flex items-center justify-between">
+<span class="text-label-md font-label-md text-primary font-semibold">How long does 1 pack of 2 KG last?</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant faq-icon">expand_more</span>
+</div>
+<p class="faq-ans text-body-sm font-body-sm text-on-surface-variant mt-2 hidden leading-relaxed">
+          For an individual taking a daily 2-spoon morning routine, 2 KG (4 x 500g packets) provides approximately 45 to 60 days of wholesome vitality.
+        </p>
+</div>
+<div class="faq-item p-3 rounded-lg bg-surface-container cursor-pointer">
+<div class="flex items-center justify-between">
+<span class="text-label-md font-label-md text-primary font-semibold">Can children and elderly consume this malt?</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant faq-icon">expand_more</span>
+</div>
+<p class="faq-ans text-body-sm font-body-sm text-on-surface-variant mt-2 hidden leading-relaxed">
+          Yes! It is 100% natural with zero chemicals, wheat, or sugar. Children love it with warm milk and a pinch of palm jaggery, while elders find it light and restorative for joint wellness.
+        </p>
+</div>
+<div class="faq-item p-3 rounded-lg bg-surface-container cursor-pointer">
+<div class="flex items-center justify-between">
+<span class="text-label-md font-label-md text-primary font-semibold">Is Cash on Delivery (COD) available?</span>
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant faq-icon">expand_more</span>
+</div>
+<p class="faq-ans text-body-sm font-body-sm text-on-surface-variant mt-2 hidden leading-relaxed">
+          We process dispatches via direct UPI / Bank Transfer on WhatsApp confirmation for priority tracking via DTDC Express &amp; RTC Cargo hubs.
+        </p>
+</div>
+</div>
+<!-- Statutory FSSAI & Disclaimer -->
+<div class="flex flex-col p-4 rounded-xl bg-surface-container text-on-surface-variant gap-1.5 text-center">
+<span class="text-caption font-caption text-secondary font-semibold uppercase tracking-wider">FSSAI Lic. No. 10124026000511</span>
+<p class="text-caption font-caption leading-relaxed">
+        This product is a traditional Siridhanya cereal dietary preparation. It is not intended to diagnose, cure, treat, or prevent any clinical disease. Consult Coach Uday Kiran or your family physician for personalized clinical nutrition protocols.
+      </p>
+</div>
+</section>
+</div>
+<script>
+  // 1. Ingredient Search & Filtering Logic
+  const searchInput = document.getElementById('ingredient-search');
+  const catPills = document.querySelectorAll('.cat-pill');
+  const ingredientCards = document.querySelectorAll('.ingredient-card');
+  let activeCategory = 'all';
+
+  function filterIngredients() {
+    const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
+    ingredientCards.forEach(card => {
+      const cardCategory = card.getAttribute('data-category');
+      const keywords = card.getAttribute('data-keywords') || '';
+      const textContent = card.innerText.toLowerCase();
+      
+      const matchesCategory = (activeCategory === 'all') || (cardCategory === activeCategory);
+      const matchesSearch = query === '' || keywords.includes(query) || textContent.includes(query);
+
+      if (matchesCategory && matchesSearch) {
+        card.classList.remove('hidden');
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  }
+
+  if (searchInput) {
+    searchInput.addEventListener('input', filterIngredients);
+  }
+
+  catPills.forEach(pill => {
+    pill.addEventListener('click', () => {
+      catPills.forEach(p => {
+        p.classList.remove('bg-primary-container', 'text-surface');
+        p.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+      });
+      pill.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+      pill.classList.add('bg-primary-container', 'text-surface');
+      activeCategory = pill.getAttribute('data-cat');
+      filterIngredients();
+    });
+  });
+
+  // 2. Morning vs Night Routine Toggle
+  const btnMorning = document.getElementById('btn-routine-morning');
+  const btnNight = document.getElementById('btn-routine-night');
+  const routineTitle = document.getElementById('routine-title');
+  const routineDosage = document.getElementById('routine-dosage');
+  const routineDesc = document.getElementById('routine-desc');
+
+  if (btnMorning && btnNight) {
+    btnMorning.addEventListener('click', () => {
+      btnMorning.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      btnMorning.classList.remove('text-on-surface-variant');
+      btnNight.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      btnNight.classList.add('text-on-surface-variant');
+
+      routineTitle.textContent = "Morning Vitality Fuel";
+      routineDosage.textContent = "2 Spoons + 250ml Water";
+      routineDesc.textContent = "Mix 2 tablespoons of malt in 250ml water without lumps. Simmer on low flame for 15 minutes. Consume warm along with light breakfast or as a mid-morning energy anchor.";
+    });
+
+    btnNight.addEventListener('click', () => {
+      btnNight.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      btnNight.classList.remove('text-on-surface-variant');
+      btnMorning.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+      btnMorning.classList.add('text-on-surface-variant');
+
+      routineTitle.textContent = "Night Dinner Replacement";
+      routineDosage.textContent = "4 Spoons + 500ml Water";
+      routineDesc.textContent = "Mix 4 tablespoons of malt in 500ml water without lumps. Simmer on low flame for 15 minutes. Drink warm as a complete light dinner replacement. Ideal for belly fat reduction, sound restorative sleep, and waking refreshed.";
+    });
+  }
+
+  // 3. 15-Minute Simmer Timer
+  const timerDisplay = document.getElementById('timer-display');
+  const timerToggleBtn = document.getElementById('timer-toggle-btn');
+  const timerResetBtn = document.getElementById('timer-reset-btn');
+  const timerStatus = document.getElementById('timer-status');
+
+  let totalSeconds = 15 * 60;
+  let timerInterval = null;
+  let isTimerRunning = false;
+
+  function updateTimerDisplay() {
+    const minutes = Math.floor(totalSeconds / 60);
+    const seconds = totalSeconds % 60;
+    timerDisplay.textContent = `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+  }
+
+  if (timerToggleBtn && timerResetBtn) {
+    timerToggleBtn.addEventListener('click', () => {
+      if (!isTimerRunning) {
+        isTimerRunning = true;
+        timerToggleBtn.textContent = 'Pause Timer';
+        timerStatus.textContent = 'Simmering on low flame...';
+        timerInterval = setInterval(() => {
+          if (totalSeconds > 0) {
+            totalSeconds--;
+            updateTimerDisplay();
+          } else {
+            clearInterval(timerInterval);
+            isTimerRunning = false;
+            timerToggleBtn.textContent = 'Start Again';
+            timerStatus.textContent = '✅ 15 Minutes complete! Bioavailability activated!';
+            if (navigator.vibrate) navigator.vibrate([200, 100, 200]);
+          }
+        }, 1000);
+      } else {
+        clearInterval(timerInterval);
+        isTimerRunning = false;
+        timerToggleBtn.textContent = 'Resume Timer';
+        timerStatus.textContent = 'Paused';
+      }
+    });
+
+    timerResetBtn.addEventListener('click', () => {
+      clearInterval(timerInterval);
+      isTimerRunning = false;
+      totalSeconds = 15 * 60;
+      updateTimerDisplay();
+      timerToggleBtn.textContent = 'Start 15m Timer';
+      timerStatus.textContent = 'Ready to begin';
+    });
+  }
+
+  // 4. WhatsApp Enquiry Form Submitter
+  const enquiryForm = document.getElementById('order-enquiry-form');
+  if (enquiryForm) {
+    enquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('lead-name').value.trim();
+      const phone = document.getElementById('lead-phone').value.trim();
+      const whatsapp = document.getElementById('lead-whatsapp').value.trim();
+      const city = document.getElementById('lead-city').value.trim();
+      const pincode = document.getElementById('lead-pincode').value.trim();
+      const purpose = document.getElementById('lead-purpose').value;
+      const notes = document.getElementById('lead-notes').value.trim();
+
+      const message = `*NEW ENQUIRY - UDAY NUTRITION COACH*%0A%0A` +
+        `*Name:* ${encodeURIComponent(name)}%0A` +
+        `*Calling Phone:* ${encodeURIComponent(phone)}%0A` +
+        `*WhatsApp:* ${encodeURIComponent(whatsapp)}%0A` +
+        `*City / State:* ${encodeURIComponent(city)}%0A` +
+        `*Pincode:* ${encodeURIComponent(pincode)}%0A` +
+        `*Purpose:* ${encodeURIComponent(purpose)}%0A` +
+        (notes ? `*Notes:* ${encodeURIComponent(notes)}%0A` : '') +
+        `%0A_Sent via Uday Nutrition Coach Portal_`;
+
+      const whatsappUrl = `https://wa.me/919959708593?text=${message}`;
+      window.open(whatsappUrl, '_blank');
+    });
+  }
+
+  // 5. FAQ Accordion Logic
+  const faqItems = document.querySelectorAll('.faq-item');
+  faqItems.forEach(item => {
+    item.addEventListener('click', () => {
+      const answer = item.querySelector('.faq-ans');
+      const icon = item.querySelector('.faq-icon');
+      if (answer) {
+        const isHidden = answer.classList.contains('hidden');
+        answer.classList.toggle('hidden');
+        if (icon) {
+          icon.textContent = isHidden ? 'expand_less' : 'expand_more';
+        }
+      }
+    });
+  });
+</script></main><a class="fixed bottom-24 right-margin-mobile z-40 w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center shadow-[0_12px_32px_-4px_rgba(27,59,43,0.25)] hover:scale-105 active:scale-95 transition-transform" href="https://wa.me/919959708593" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[26px]">chat</span></a><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-active-classes="text-primary-container font-semibold"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] transition-colors text-primary-container font-semibold" data-path="home" href="#home"><span class="material-symbols-outlined text-[22px]">spa</span><span class="font-caption text-caption mt-0.5">Home</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="catalog" href="#catalog"><span class="material-symbols-outlined text-[22px]">inventory_2</span><span class="font-caption text-caption mt-0.5">Catalog</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="how-to-prepare" href="#prepare"><span class="material-symbols-outlined text-[22px]">local_cafe</span><span class="font-caption text-caption mt-0.5">Prepare</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="opportunity" href="#opportunity"><span class="material-symbols-outlined text-[22px]">workspace_premium</span><span class="font-caption text-caption mt-0.5">Opportunity</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] text-on-surface-variant hover:text-on-surface transition-colors" data-path="contact-and-order" href="#contact"><span class="material-symbols-outlined text-[22px]">shopping_bag</span><span class="font-caption text-caption mt-0.5">Order</span></a></div></nav></body></html>
